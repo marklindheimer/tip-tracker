@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ex-1",
+    "date": "2026-01-15",
+    "cash": 0,
+    "card": 200,
+    "tipsharePct": 0,
+    "hours": 0,
+    "note": "Example Server"
+  },
+  {
+    "id": "ex-2",
+    "date": "2026-01-16",
+    "cash": 0,
+    "card": 400,
+    "tipsharePct": 0,
+    "hours": 0,
+    "note": ""
+  },
+  {
+    "id": "ex-3",
+    "date": "2026-01-17",
+    "cash": 0,
+    "card": 600,
+    "tipsharePct": 0,
+    "hours": 0,
+    "note": ""
+  },
+  {
+    "id": "ex-4",
+    "date": "2026-01-22",
+    "cash": 0,
+    "card": 100,
+    "tipsharePct": 0,
+    "hours": 0,
+    "note": ""
+  },
+  {
+    "id": "ex-5",
+    "date": "2026-01-23",
+    "cash": 20,
+    "card": 300,
+    "tipsharePct": 0,
+    "hours": 0,
+    "note": ""
+  }
+]

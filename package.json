@@ -1,0 +1,14 @@
+{
+  "name": "tip-tracker",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm test -w @tip-tracker/domain",
+    "dev": "npm run dev -w @tip-tracker/web",
+    "build": "npm run build -w @tip-tracker/web",
+    "typecheck": "npm run typecheck -ws --if-present"
+  }
+}

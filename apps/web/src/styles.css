@@ -1,0 +1,110 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #22d3ee;
+  --line: #334155;
+  --bad: #f87171;
+  --good: #4ade80;
+  font-family: system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.shell {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 16px 80px;
+}
+
+h1 { margin: 0 0 8px; font-size: 1.7rem; }
+h2 { margin: 0 0 12px; font-size: 1.15rem; }
+h3 { margin: 16px 0 8px; font-size: 1rem; }
+
+.banner, .hint, .empty {
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+
+button, .tabs button {
+  background: var(--accent);
+  color: #082f49;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font: inherit;
+  font-weight: 650;
+}
+
+button.ghost, .tabs button {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.tabs button.active {
+  background: var(--accent);
+  color: #082f49;
+  border-color: transparent;
+}
+
+button:disabled { opacity: 0.45; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+label.check { flex-direction: row; align-items: center; }
+
+input, textarea {
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.row { display: flex; gap: 12px; }
+.row > * { flex: 1; }
+
+.list { list-style: none; padding: 0; margin: 0; }
+.shift, .split { display: flex; justify-content: space-between; gap: 12px; }
+.end { text-align: right; }
+.flag { color: var(--bad); font-weight: 700; }
+.gap { color: var(--good); }
+.error { color: var(--bad); font-weight: 700; }
+
+@media (max-width: 640px) {
+  .row { flex-direction: column; gap: 0; }
+  .shift { flex-direction: column; }
+  .end { text-align: left; }
+}
